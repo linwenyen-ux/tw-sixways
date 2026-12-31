@@ -124,7 +124,7 @@ code{background:var(--chip);padding:1px 5px;border-radius:4px;font-size:12px;
   <h1>台股戰情圖 · 雙週期波動通道＋CCI_A＋TD 序列</h1>
   <a class="swap" href="https://linwenyen-ux.github.io/us-sixways/chart/">切到美股 →</a>
 </div>
-<div class="sub">21 檔可切換（大盤、持股與常看）｜預設 TWII · 近 6 個月 ｜ 嵌入 2025-06-01 起日線 389 根、週線 82 根 ｜ 最後一根 2026-12-31 ｜ 產出 2026-12-31</div>
+<div class="sub">21 檔可切換（大盤、持股與常看）｜預設 TWII · 近 6 個月 ｜ 嵌入 2025-06-01 起日線 389 根、週線 82 根 ｜ 最後一根 2026-12-31 ｜ 產出 2027-01-01</div>
 
 <div class="card">
   <div class="symbar">
@@ -263,7 +263,7 @@ code{background:var(--chip);padding:1px 5px;border-radius:4px;font-size:12px;
 
   <details class="fold"><summary>資料與驗證</summary>
   <div class="bd">
-  · 全部來自本機 <code>zhu_cache/prices.pkl</code>（台股六大策略每日層在收盤後更新的共用快取），本頁不另外取價。<br>
+  · 全部來自本機 <code>zhu_cache/prices.pkl</code>（台股六大策略每日層在收盤後更新的共用快取），本頁不另外取價。<br>⚠️ <b>最後一根的成交量是當日暫定值</b>：Yahoo 在 15:10 給的量會在隔日被下修（2026-10-30 實測抽樣 80 檔全部變動、中位數 −1.2%、最糟 −13.0%），隔天排程會自動更正。<b>價格不受影響</b>，受影響的只有量與量比。<br>
   · 未定案的當日 K 棒一律剔除（沿用本機 <code>zhu_cci.py</code> 的 <code>settled_only</code>）。
     最後一根＝<b>2026-12-31</b>，快取更新時間 2026-12-31 15:10。<br>  · <span class="stale">⚠️ 這些標的的最後一根比全市場落後：3596 智易（2026-10-12） —— 快取裡就是這樣（可能已下市、改代號或來源抓不到），圖上畫到哪天就是哪天，沒有補值。</span><br>
   · CCI 用<b>完整歷史</b>（2017 年起）計算後才截出顯示區間，所以 CCI_B(144) 與週線 CCI 在圖上第一根就是有效值。<br>
